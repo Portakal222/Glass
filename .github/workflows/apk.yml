@@ -16,6 +16,7 @@ jobs:
         run: |
           M=and/app/src/main
           mkdir -p $M/java/com/portakal/glass $M/res/drawable $M/assets
+          unzip -o Glass-v2.zip -d uygulama
           cp -r uygulama $M/assets/
           cp uygulama/icon-512.png $M/res/drawable/icon.png
           cat > and/settings.gradle <<'EOF'
